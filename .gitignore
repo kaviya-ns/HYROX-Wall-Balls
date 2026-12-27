@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Auto-downloaded MediaPipe model weights (re-downloaded automatically by pose_tracker.py)
+models/*.task
+
+# Generated outputs & temporary video files
+outputs/
+raw_videos/
+*.raw.mp4
+
+# Environment & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
