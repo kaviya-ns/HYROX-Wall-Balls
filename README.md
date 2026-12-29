@@ -1,6 +1,6 @@
 # HYROX Wall Balls — Rule-Based Form-Check Prototype
 
-A transparent, rule-based computer-vision form-checking prototype for **HYROX Station 8 (Wall Balls)**, paired with a multi-sensor **IMU + EMG fusion research note** ([Part2_IMU_EMG_Research_Note.pdf](Part 2/Part2_IMU_EMG_Research_Note.pdf)).
+A transparent, rule-based computer-vision form-checking prototype for **HYROX Station 8 (Wall Balls)**, paired with a multi-sensor **IMU + EMG fusion research note** ([Part2_IMU_EMG_Research_Note.pdf](https://github.com/kaviya-ns/HYROX-Wall-Balls/blob/main/Part%202/Part2_IMU_EMG_Research_Note.pdf)).
 
 Built with **Python, MediaPipe Pose, OpenCV, SciPy, Plotly, and Streamlit**. No ML form classifier is used — every verdict is driven by explicit, tunable biomechanical thresholds grounded in the official HYROX rulebook, and the system explicitly flags unreliable tracking or unassessable camera views instead of guessing.
 
